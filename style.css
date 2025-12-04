@@ -1,0 +1,80 @@
+#container{
+    width: 1000px;
+    margin: 0 auto;
+}
+
+h1{
+    font-family: "微軟正黑體",sans-serif;
+    font-size: 28pt; 
+    font-weight: bold;
+}
+
+.classroom{
+     font-family: "微軟正黑體",sans-serif;
+     font-size: 17pt; 
+     font-weight: bold;
+     color: hsl(182, 25%, 50%);
+}
+.about{
+    font-family: "微軟正黑體",sans-serif;
+    border-left: 10px solid;
+    border-color: cadetblue;
+    padding-left: 10px;
+}
+
+.word{
+    font-family: "微軟正黑體",sans-serif;
+    line-height: 1em;
+}
+
+.fav{
+    font-family: "微軟正黑體",sans-serif;
+    font-weight: bold;
+    color: hsl(182, 25%, 50%);
+}
+
+.table{
+      border-collapse: collapse;
+      margin: 20px;
+}
+
+table, th, td{
+   border: 1px solid cornflowerblue;
+}
+
+th, td{
+    padding: 5px;
+}
+
+.pic{
+    margin-top: 50px;
+    margin-left: 350px;
+    margin-bottom: 50px;
+}
+
+.link{
+    border-bottom: 3px dotted;
+    padding-bottom: 20px;
+}
+
+.iconlist{
+    list-style: none;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.iconlist li{
+    position: relative;
+    padding-left: 35px;
+    line-height: 1.6;
+}
+
+.iconlist li::before{
+    content:"";
+    position: absolute;
+    left:0;
+    top: 0.2em;
+    width: 30px;
+    height: 22px;
+    background:url("one.jpg") no-repeat center/contain;
+}
